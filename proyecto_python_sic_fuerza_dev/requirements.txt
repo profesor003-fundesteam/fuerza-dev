@@ -1,6 +1,0 @@
-pandas
-scipy
-python-dotenv
-google-genai
-streamlit
-plotly
