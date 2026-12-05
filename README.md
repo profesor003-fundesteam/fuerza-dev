@@ -70,7 +70,8 @@ Archivo o carpeta | Función
 ### Estructura del proyecto
 
 ```
-proyecto_python_fuerza_dev/
+
+fuerza-dev/
 │
 ├── backend/
 │   ├── __init__.py
@@ -96,7 +97,9 @@ proyecto_python_fuerza_dev/
 ├── .env
 ├── .gitignore
 ├── requirements.txt
-└── README.md
+├── README.md
+└── LICENSE
+
 ```
 
 ## Fuentes de datos
@@ -140,30 +143,30 @@ Visual Studio Code | Entorno utilizado para desarrollar y organizar el código.
 - Conexión a Internet para instalar las dependencias y utilizar Gemini.
 - Una clave propia de Google Gemini API.
 
+
 ### Instalación
 
-1. Descargar o clonar el repositorio.
-2. Abrir la carpeta del proyecto en Visual Studio Code.
+1. Clonar el repositorio desde GitHub.
+2. Abrir la carpeta `fuerza-dev` en Visual Studio Code.
 3. Crear un entorno virtual:
 
-```
+```powershell
 python -m venv .venv
 ```
+4. Activar el entorno virtual:
 
-1. Activar el entorno virtual:
-
+```powershell
+.\.venv\Scripts\Activate.ps1
 ```
-.venv\Scripts\activate
-```
 
-1. Instalar las dependencias:
+5. Instalar las dependencias:
 
-```
+```powershell
 python -m pip install -r requirements.txt
 ```
 
 ### Configuración de Gemini
-En el archivo `.env` en la carpeta principal del proyecto
+Crear un archivo `.env` en la carpeta principal del proyecto
 
 Agregar la clave personal de Google Gemini:
 
